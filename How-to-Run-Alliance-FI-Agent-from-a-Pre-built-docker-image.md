@@ -2,7 +2,7 @@ Please read the instruction how to install docker from here https://docs.docker.
 
 From terminal:
 
-`$ docker run -it -p 5001:5001 --name codeathon-backend hoangen/codeathon2018`
+`$ docker run -it -p 5001:5001 --name codeathon-agent hoangen/codeathon2018`
 
 From the container command-line:
 
